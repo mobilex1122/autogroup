@@ -1,5 +1,11 @@
 # autogroup
 
+**WARNING:** Currently in early development.
+
+Small extension that groups tabs by domain.
+
+## Setup
+
 To install dependencies:
 
 ```bash
